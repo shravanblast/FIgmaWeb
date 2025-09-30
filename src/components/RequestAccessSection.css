@@ -1,0 +1,164 @@
+.request-access-section {
+  background-color: #FFFFFF;
+  padding: 60px 0 100px 0;
+}
+
+.request-access-section .container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.section-heading4 {
+  font-family: 'Gibson', sans-serif;
+  font-weight: 600;
+  font-size: 28px;
+  line-height: 1em;
+  color: #000000;
+  margin-bottom: 43px;
+}
+
+.section-description2 {
+  font-family: 'Gibson', sans-serif;
+  font-weight: 250;
+  font-size: 18px;
+  line-height: 1.4;
+  color: #000000;
+  margin: 0;
+  max-width: 549px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.access-form {
+  max-width: 815px;
+  margin: 0 auto;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  margin-bottom: 30px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-input,
+.form-select {
+  padding: 6px 12px;
+  border: 1px solid #000000;
+  border-radius: 4px;
+  font-family: 'Avenir Next', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.4;
+  color: #000000;
+  background-color: #FFFFFF;
+  height: 44px;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.form-input::placeholder {
+  color: #000000;
+}
+
+.select-wrapper {
+  position: relative;
+}
+
+.form-select {
+  appearance: none;
+  background-color: #FFFFFF;
+  cursor: pointer;
+  padding-right: 40px;
+}
+
+.select-arrow {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+.form-submit {
+  display: flex;
+  justify-content: center;
+  margin-top: 56px;
+}
+
+.submit-btn {
+  background-color: #C60C30;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 6px;
+  padding: 16px 24px;
+  font-family: 'Gibson', sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 1.2;
+  letter-spacing: 1.25%;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  min-width: 145px;
+  min-height: 49px;
+}
+
+.submit-btn:hover {
+  background-color: #A00A28;
+}
+
+@media (max-width: 1200px) {
+  .request-access-section .container {
+    padding: 0 24px;
+  }
+  
+  .form-row {
+    gap: 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .request-access-section {
+    padding: 40px 0 100px 0;
+  }
+  
+  .section-header {
+    margin-bottom: 60px;
+  }
+  
+  .section-heading4 {
+    font-size: 24px;
+    margin-bottom: 30px;
+  }
+  
+  .section-description2 {
+    font-size: 16px;
+  }
+  
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    margin-bottom: 40px;
+  }
+  
+  .form-submit {
+    margin-top: 40px;
+  }
+  
+  .submit-btn {
+    width: 100%;
+    max-width: 300px;
+  }
+}

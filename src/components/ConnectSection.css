@@ -1,0 +1,79 @@
+.connect-section {
+  background-color: #00626B;
+  padding: 60px 0;
+}
+
+.connect-section .container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.connect-content {
+  text-align: center;
+  max-width: 504px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.section-heading5 {
+  font-family: 'Gibson', sans-serif;
+  font-weight: 250;
+  font-size: 28px;
+  line-height: 1em;
+  color: #FFFFFF;
+  margin-bottom: 25px;
+}
+
+.section-description3 {
+  font-family: 'Gibson', sans-serif;
+  font-weight: 250;
+  font-size: 18px;
+  line-height: 1.4;
+  color: #FFFFFF;
+  margin-bottom: 30px;
+}
+
+.contact-info {
+  justify-content: center;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.contact-details {
+  text-align: center;
+}
+
+.contact-details p {
+  font-family: 'Gibson', sans-serif;
+  font-weight: 250;
+  font-size: 18px;
+  line-height: 1.4;
+  color: #FFFFFF;
+  margin: 0 0 8px 0;
+}
+
+.contact-details p:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 768px) {
+  .connect-section {
+    padding: 40px 0;
+  }
+  
+  .section-heading5 {
+    font-size: 24px;
+    margin-bottom: 40px;
+  }
+  
+  .section-description2 {
+    font-size: 16px;
+    margin-bottom: 30px;
+  }
+  
+  .contact-details p {
+    font-size: 16px;
+  }
+}

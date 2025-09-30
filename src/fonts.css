@@ -1,0 +1,34 @@
+/* Slate Std Font Face Declaration */
+@font-face {
+  font-family: 'Slate Std';
+  src: url('C:/Users/shrav/Downloads/slate/SlateMedium.TTF') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Gibson';
+  src: url('C:/Users/shrav/Downloads/gibson/Gibson.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Gibson';
+  src: url('C:/Users/shrav/Downloads/gibson/gibson-light.ttf') format('truetype');
+  font-weight: 250;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Gibson';
+  src: url('C:/Users/shrav/Downloads/gibson/gibson-semibold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* If you have other weights (Regular, Bold, etc.), add them here following the same pattern */

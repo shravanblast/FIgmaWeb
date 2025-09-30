@@ -1,0 +1,143 @@
+
+.self-service-section {
+  background-color: #00626B;
+  padding: 40px 0;
+}
+
+.self-service-section .container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.content-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 111px;
+  max-width: 1080px;
+  margin: 0 auto;
+}
+
+.text-content {
+  flex: 0 0 330px;
+  padding-left: 10%;
+}
+
+.section-label {
+  font-family: 'Gibson', sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 1.2;
+  text-transform: uppercase;
+  color: #FFFFFF;
+  margin: 0 0 12px 0;
+  padding: 0;
+}
+
+.section-heading {
+  font-family: 'Gibson', sans-serif;
+  font-weight: 250;
+  font-size: 32px;
+  line-height: 1.1;
+  color: #FFFFFF;
+  margin: -90px 0 0 0;
+  padding: 0;
+}
+
+.section-description {
+  font-family: 'Gibson', sans-serif;
+  font-weight: 250;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #FFFFFF;
+  margin: 0;
+  max-width: 280px;
+  position: relative;
+  top: -50px;
+}
+
+.features-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.feature-item {
+  display: flex;
+  align-items: center;
+  gap: 47px;
+  padding: 30px 0;
+}
+
+.feature-icon {
+  flex-shrink: 0;
+  width: 40px;
+  display: flex;
+  justify-content: center;
+}
+
+.feature-text {
+  font-family: 'Gibson', sans-serif;
+  font-weight: 250;
+  font-size: 20px;
+  line-height: 1.2;
+  color: #FFFFFF;
+  flex: 1;
+}
+
+.feature-divider {
+  height: 0.5px;
+  background-color: #FFFFFF;
+  width: 100%;
+}
+
+
+@media (max-width: 1200px) {
+  .content-wrapper {
+    gap: 60px;
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .text-content {
+    flex: none;
+    max-width: 100%;
+    padding-left: 0;
+  }
+  
+  .features-content {
+    max-width: 600px;
+  }
+}
+
+@media (max-width: 768px) {
+  .self-service-section {
+    padding: 40px 0;
+  }
+  
+  .content-wrapper {
+    gap: 40px;
+  }
+  
+  .section-heading {
+    font-size: 24px;
+    margin: 0 0 22px 0;
+    padding: 0;
+  }
+  
+  .feature-item {
+    gap: 24px;
+    padding: 24px 0;
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .feature-text {
+    font-size: 18px;
+  }
+  
+  .feature-icon {
+    width: auto;
+  }
+}

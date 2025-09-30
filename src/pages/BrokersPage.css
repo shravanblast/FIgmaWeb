@@ -1,0 +1,426 @@
+.broker-dashboard {
+  min-height: 100vh;
+  background-color: #FFFFFF;
+  font-family: 'IBM Plex Sans', sans-serif;
+}
+
+/* Header Styles */
+.intact-header {
+  background-color: #FFFFFF;
+  padding: 14px 24px;
+  border-bottom: 1px solid #E6EEEF;
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.utility-nav {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.profile-section {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+}
+
+.login-icon {
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.profile-text {
+  font-family: 'IBM Plex Sans', sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 1.33;
+  color: #007B87;
+}
+
+.arrow-icon {
+  width: 14px;
+  height: 7.59px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Main Navigation */
+.main-navigation {
+  background-color: #FFFFFF;
+  padding: 16px 24px 8px;
+  border-bottom: 1px solid #E6EEEF;
+}
+
+.nav-tabs {
+  display: flex;
+  gap: 64px;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.nav-tab {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  height: 40px;
+  cursor: pointer;
+  position: relative;
+}
+
+.nav-tab span {
+  font-family: 'IBM Plex Sans', sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #007B87;
+  padding: 0 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nav-tab.active .active-line {
+  height: 7px;
+  background-color: #00B3BC;
+  border-radius: 3.5px 3.5px 0 0;
+}
+
+/* Dashboard Content */
+.dashboard-content {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 27px 20px 0;
+  position: relative;
+}
+
+/* Policy Stats */
+.policy-stats {
+  margin-bottom: 16px;
+}
+
+.stat-bar {
+  display: flex;
+  gap: 8px;
+  width: 690px;
+}
+
+.stat-box {
+  flex: 1;
+  background-color: #FFFFFF;
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0px 2px 8px 0px rgba(216, 216, 216, 0.7);
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+  text-align: center;
+}
+
+.stat-box.selected {
+  background-color: #007B87;
+}
+
+.stat-box.selected .stat-number {
+  color: #FFFFFF;
+}
+
+.stat-box.selected .stat-label {
+  color: #FFFFFF;
+}
+
+.stat-number {
+  font-family: 'Gibson', sans-serif;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 1.5;
+  color: #07A36A;
+}
+
+.stat-box.warning .stat-number {
+  color: #D2A106;
+}
+
+.stat-label {
+  font-family: 'IBM Plex Sans', sans-serif;
+  font-weight: 600;
+  font-size: 12px;
+  line-height: 1.33;
+  color: #000000;
+}
+
+/* Dashboard Layout */
+.dashboard-layout {
+  display: flex;
+  gap: 22px;
+}
+
+/* Left Content - Action Cards */
+.left-content {
+  width: 217px;
+}
+
+.action-cards {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 0 8px 16px;
+}
+
+.action-card {
+  width: 200px;
+  background-color: #FFFFFF;
+  border: 1px solid #F0F0F0;
+  border-radius: 8px;
+  box-shadow: 0px 4px 8px 0px rgba(216, 216, 216, 1);
+  padding: 20px 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.action-card:hover {
+  transform: translateY(-2px);
+}
+
+.card-icon {
+  width: 64px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card-text {
+  font-family: 'IBM Plex Sans', sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #007B87;
+  text-align: center;
+}
+
+/* Right Content */
+.right-content {
+  width: 453px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Tasks Section */
+.tasks-section {
+  display: flex;
+  flex-direction: column;
+}
+
+.section-header {
+  background: linear-gradient(179deg, rgba(245, 248, 250, 1) 0%, rgba(211, 227, 229, 1) 100%);
+  border-radius: 8px 8px 0 0;
+  padding: 8px 10px;
+  text-align: center;
+}
+
+.section-header h3 {
+  font-family: 'IBM Plex Sans', sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #333333;
+  margin: 0;
+}
+
+.section-content {
+  background-color: #E6EEEF;
+  border: 1px solid #E6EEEF;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+
+.task-inbox {
+  background-color: #FFFFFF;
+  border-radius: 4px;
+  padding: 8px 16px;
+  width: 100%;
+  display: flex;
+  gap: 16px;
+}
+
+.no-tasks {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 4px;
+}
+
+.no-tasks span {
+  font-family: 'IBM Plex Sans', sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 1.33;
+  color: #333333;
+  text-align: center;
+}
+
+/* Activity Feed */
+.activity-feed {
+  background-color: #FFFFFF;
+  border: 1px solid #E6EEEF;
+  border-radius: 8px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.activity-content {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 4px 0;
+}
+
+.activity-item {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.activity-text {
+  font-family: 'IBM Plex Sans', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #333333;
+  height: 18px;
+}
+
+.activity-date {
+  font-family: 'IBM Plex Sans', sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 1.33;
+  color: #757575;
+  width: 100px;
+  height: 18px;
+}
+
+/* Truck Illustrations */
+.truck-illustrations {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  pointer-events: none;
+  z-index: -1;
+}
+
+.delivery-truck {
+  position: absolute;
+  left: 9px;
+  bottom: -180px;
+  width: 286px;
+  height: 286px;
+  opacity: 0.1;
+}
+
+.truck-2 {
+  position: absolute;
+  right: 315px;
+  bottom: -150px;
+  width: 238px;
+  height: 238px;
+  opacity: 0.1;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+  .dashboard-layout {
+    flex-direction: column;
+    gap: 16px;
+  }
+  
+  .left-content,
+  .right-content {
+    width: 100%;
+  }
+  
+  .stat-bar {
+    width: 100%;
+  }
+  
+  .truck-illustrations {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .header-content {
+    flex-direction: column;
+    gap: 16px;
+  }
+  
+  .logo-text {
+    font-size: 24px;
+  }
+  
+  .nav-tabs {
+    flex-wrap: wrap;
+    gap: 32px;
+  }
+  
+  .dashboard-content {
+    padding: 20px 16px 0;
+  }
+  
+  .stat-bar {
+    flex-direction: column;
+    gap: 8px;
+  }
+  
+  .action-cards {
+    padding: 0;
+  }
+  
+  .action-card {
+    width: 100%;
+    padding: 20px 40px;
+  }
+}
+
+@media (max-width: 480px) {
+  .nav-tabs {
+    gap: 16px;
+    justify-content: center;
+  }
+  
+  .nav-tab span {
+    font-size: 14px;
+  }
+  
+  .logo-text {
+    font-size: 20px;
+  }
+  
+  .action-card {
+    padding: 20px;
+  }
+}

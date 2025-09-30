@@ -1,0 +1,162 @@
+.why-intact-section {
+  background-color: #004248;
+  padding: 49px 0 50px 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.why-intact-section .container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 24px;
+  overflow: hidden;
+}
+
+.content-wrapper {
+  display: flex;
+  align-items: flex-start;
+  gap: 185px;
+  max-width: 1175px;
+  margin: 0 auto;
+  height: 318px;
+  overflow: hidden;
+}
+
+.text-content {
+  flex: 0 0 459px;
+  padding-top: 0;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.section-title {
+  font-family: 'Gibson', sans-serif;
+  font-weight: 250;
+  font-size: 28px;
+  line-height: 1em;
+  color: #FFFFFF;
+  margin-bottom: 30px;
+  flex-shrink: 0;
+}
+
+.benefits-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  flex: 1;
+}
+
+.benefit-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+}
+
+.arrow-bullet {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  margin-top: 6px;
+  flex-shrink: 0;
+}
+
+.arrow-icon {
+  width: 6px;
+  height: 15px;
+  flex-shrink: 0;
+}
+
+.benefit-item span {
+  font-family: 'Gibson', sans-serif;
+  font-weight: 250;
+  font-size: 18px;
+  line-height: 1.4;
+  color: #FFFFFF;
+  flex: 1;
+}
+
+.medal-container {
+  margin-top: 20px;
+  display: flex;
+  justify-content: flex-start;
+  flex-shrink: 0;
+}
+
+.medal-icon {
+  width: 100px;
+  height: 100px;
+}
+
+.image-content {
+  flex: 0 0 530px;
+  overflow: hidden;
+}
+
+.intact-image {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.intact-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+@media (max-width: 1200px) {
+  .content-wrapper {
+    gap: 60px;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  
+  .text-content {
+    flex: none;
+    max-width: 100%;
+    padding-top: 0;
+  }
+  
+  .image-content {
+    flex: none;
+    max-width: 100%;
+    overflow: hidden;
+  }
+  
+  .benefit-item {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .why-intact-section {
+    padding: 40px 0 100px 0;
+  }
+  
+  .section-title {
+    font-size: 24px;
+    margin-bottom: 40px;
+  }
+  
+  .benefits-list {
+    gap: 20px;
+  }
+  
+  .benefit-item span {
+    font-size: 16px;
+  }
+  
+  .image-content {
+    max-width: 400px;
+  }
+  
+  .intact-image {
+    height: 200px;
+  }
+}
